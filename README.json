@@ -162,7 +162,7 @@
                 "open_issues": 0,
                 "owner": "narthchin",
                 "repo": "Tool-IQA",
-                "stars": 17,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-10-15T21:50:16.413Z"
@@ -1183,10 +1183,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2024,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39567,
+                "stars": 39577,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -1207,11 +1207,11 @@
                 "id": 432720685,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T08:23:03Z",
+                "last_commit": "2026-11-28T06:22:31Z",
                 "open_issues": 54,
                 "owner": "chaofengc",
                 "repo": "IQA-PyTorch",
-                "stars": 3460,
+                "stars": 3459,
                 "topics": [
                   "blind-image-quality-assessment",
                   "image-aesthetic-assessment",
@@ -2513,6 +2513,45 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:55:40.215Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation",
+                  "description": ", Madono et al. Github | Project | Bibtex | Line art colorization evaluation",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Hint-AUC (IEEE TVCG 2026): deterministic region-based hint generation, Hint-AUC evaluation and the DetFill colorization model — code, checkpoints, data and reproduction package",
+                    "homepage": "https://madonokouki.github.io/projects/hintauc/",
+                    "id": 1286990243,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-27T04:53:12Z",
+                    "open_issues": 2,
+                    "owner": "MADONOKOUKI",
+                    "repo": "DetFill-with-DHT",
+                    "stars": 0,
+                    "topics": [
+                      "anime",
+                      "benchmark",
+                      "colorization",
+                      "computer-graphics",
+                      "deep-learning",
+                      "diffusion-models",
+                      "evaluation-metrics",
+                      "hint-auc",
+                      "huggingface",
+                      "illustration",
+                      "image-colorization",
+                      "line-art-colorization",
+                      "manga",
+                      "pytorch",
+                      "reproducibility",
+                      "sketch-colorization",
+                      "tvcg"
+                    ]
+                  },
+                  "first_seen": "2026-11-29T00:05:04.090Z"
                 }
               ],
               "description": null,
@@ -2784,7 +2823,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:41:24.916Z",
+    "last_updated": "2026-11-29T00:05:04.090Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive collection of IQA papers",
@@ -2792,8 +2831,8 @@
       "id": 432720250,
       "language": "TeX",
       "license": "MIT",
-      "last_commit": "2026-11-04T01:11:35Z",
-      "open_issues": 9,
+      "last_commit": "2026-11-28T06:10:21Z",
+      "open_issues": 8,
       "owner": "chaofengc",
       "repo": "Awesome-Image-Quality-Assessment",
       "stars": 1555,
@@ -2806,7 +2845,7 @@
         "iqa-dataset"
       ]
     },
-    "original_repository_sha": "c95b427b8a6a0781b0739d27954996613a916443",
+    "original_repository_sha": "37d88fac8bfebe3f5360fefe1a2fd8c5dbee948e",
     "enhanced_repository": "enhansome/enhansome-Awesome-Image-Quality-Assessment",
     "enhanced_repository_description": null,
     "title": "Awesome Image Quality Assessment (IQA) with stars"
