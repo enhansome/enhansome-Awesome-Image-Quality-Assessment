@@ -832,7 +832,7 @@
                 "open_issues": 6,
                 "owner": "yuvalkirstain",
                 "repo": "PickScore",
-                "stars": 609,
+                "stars": 610,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:40.215Z"
@@ -1116,7 +1116,7 @@
                 "open_issues": 8,
                 "owner": "yzc-ippl",
                 "repo": "FG-IAA",
-                "stars": 48,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-10-15T21:50:16.413Z"
@@ -1183,10 +1183,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2024,
+                "open_issues": 2025,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39577,
+                "stars": 39592,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -2402,7 +2402,7 @@
                 "open_issues": 0,
                 "owner": "shreshthsaini",
                 "repo": "jld",
-                "stars": 5,
+                "stars": 6,
                 "topics": [
                   "computer-vision",
                   "full-reference-iqa",
@@ -2823,7 +2823,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:05:04.090Z",
+    "last_updated": "2026-11-30T00:53:07.856Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive collection of IQA papers",
